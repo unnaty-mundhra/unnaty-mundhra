@@ -1,6 +1,6 @@
 # Hey, I'm Unnaty 
 
-I'm a CSE student at Manipal Institute of Technology (2nd year incoming) passionate about building things with code.
+I'm a CSE student at Manipal Institute of Technology passionate about building things with code.
 
 ## What I'm learning
 - Data Structures & Algorithms in Java
